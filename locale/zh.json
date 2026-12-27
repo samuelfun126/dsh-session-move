@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "会话跨工作区移动",
+    "description": "添加全局斜杠命令 /move-session：/move-session <会话> [工作区] 把对话移动到另一个工作区，支持 --list 和 --cancel。迁移会在完全退出 DSH 后自动执行并先备份，重新打开 DeepSeek Harness 后生效。"
+  }
+}

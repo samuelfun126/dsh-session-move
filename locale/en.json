@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session workspace move",
+    "description": "Adds the global /move-session slash command: /move-session <session> [workspace] moves a conversation to another workspace, with --list and --cancel. Migration runs after you fully quit DSH, creates a backup first, and takes effect when you reopen DeepSeek Harness."
+  }
+}
